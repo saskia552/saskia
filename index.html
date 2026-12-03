@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlueDrive | Dealer Motor & Mobil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#"><span class="brand-mark">B</span> BlueDrive<span>.</span></a>
+    <nav><a href="#home">Beranda</a><a href="#catalog">Kendaraan</a><a href="#about">Tentang</a></nav>
+    <button class="cart-toggle" id="cartToggle">Keranjang <span class="cart-count" id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+        <h1>Drive your<br><em>next story.</em></h1>
+        <p class="hero-desc">Temukan motor dan mobil pilihan dengan kualitas terpercaya, desain menarik, dan harga transparan.</p>
+        <a class="primary-btn" href="#catalog">Lihat kendaraan <span>↗</span></a>
+        <div class="hero-note"><span class="tiny-line"></span> Find the ride that moves you.</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-blob"></div>
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1100&q=85" alt="Mobil pilihan BlueDrive">
+        <div class="floating-tag"><span>✦</span> Quality selection<br><small>Cars & motorcycles</small></div>
+      </div>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR VEHICLE COLLECTION</p><h2>Find your ride</h2></div>
+        <p>Pilihan kendaraan untuk setiap<br>perjalanan dan kebutuhanmu.</p>
+      </div>
+      <div class="filters">
+        <button class="filter active" data-filter="all">Semua</button>
+        <button class="filter" data-filter="Mobil">Mobil</button>
+        <button class="filter" data-filter="Motor">Motor</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-icon">✦</div>
+      <div><p class="eyebrow">BLUE DRIVE PROMISE</p><h2>Choose with<br><em>confidence.</em></h2></div>
+      <p>BlueDrive menghadirkan pilihan motor dan mobil untuk menemani aktivitasmu. Lihat detail kendaraan, bandingkan harga, lalu masukkan pilihanmu ke keranjang.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">B</span> BlueDrive<span>.</span></a><p>© 2026 BlueDrive Dealer · Your journey, our priority</p></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Keranjang pilihan kendaraan">
+    <div class="cart-header"><div><p class="eyebrow">YOUR SHORTLIST</p><h2>Keranjang</h2></div><button class="close-cart" id="closeCart">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Belum ada kendaraan pilihan ♡</p></div>
+    <div class="cart-footer">
+      <div class="total-row"><span>Total harga</span><strong id="cartTotal">Rp0</strong></div>
+      <button class="checkout-btn" id="checkoutBtn">Kirim permintaan <span>↗</span></button>
+      <small>Demo katalog — belum terhubung ke transaksi atau pembayaran.</small>
+    </div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
